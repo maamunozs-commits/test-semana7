@@ -23,7 +23,7 @@ public class PeliculaController {
     @Autowired
     private PeliculaService peliculaService;
 
-    // ===================== GET ALL =====================
+    // GET ALL - Retorna todas las películas con links HATEOAS
     @GetMapping
     public ResponseEntity<CollectionModel<EntityModel<Pelicula>>> obtenerTodas() {
         List<EntityModel<Pelicula>> peliculas = peliculaService.obtenerTodas()
@@ -40,7 +40,7 @@ public class PeliculaController {
         return ResponseEntity.ok(CollectionModel.of(peliculas, selfLink));
     }
 
-    // ===================== GET BY ID =====================
+    // GET BY ID - Retorna una película por su ID con links HATEOAS
     @GetMapping("/{id}")
     public ResponseEntity<EntityModel<Pelicula>> obtenerPorId(@PathVariable Long id) {
         return peliculaService.obtenerPorId(id)
@@ -56,7 +56,7 @@ public class PeliculaController {
                 .orElse(ResponseEntity.notFound().build());
     }
 
-    // ===================== POST =====================
+    // POST - Crea una nueva película
     @PostMapping
     public ResponseEntity<EntityModel<Pelicula>> crear(@Valid @RequestBody Pelicula pelicula) {
         Pelicula nueva = peliculaService.guardar(pelicula);
@@ -69,7 +69,7 @@ public class PeliculaController {
         return ResponseEntity.status(HttpStatus.CREATED).body(model);
     }
 
-    // ===================== PUT =====================
+    // PUT - Actualiza una película existente
     @PutMapping("/{id}")
     public ResponseEntity<EntityModel<Pelicula>> actualizar(
             @PathVariable Long id,
@@ -86,7 +86,7 @@ public class PeliculaController {
                 .orElse(ResponseEntity.notFound().build());
     }
 
-    // ===================== DELETE =====================
+    // DELETE - Elimina una película por ID
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> eliminar(@PathVariable Long id) {
         if (peliculaService.eliminar(id)) {
@@ -95,7 +95,7 @@ public class PeliculaController {
         return ResponseEntity.notFound().build();
     }
 
-    // ===================== GET BY GENERO =====================
+    // GET BY GENERO - Filtra películas por género con links HATEOAS
     @GetMapping("/genero/{genero}")
     public ResponseEntity<CollectionModel<EntityModel<Pelicula>>> buscarPorGenero(@PathVariable String genero) {
         List<EntityModel<Pelicula>> peliculas = peliculaService.buscarPorGenero(genero)
@@ -112,7 +112,7 @@ public class PeliculaController {
         return ResponseEntity.ok(CollectionModel.of(peliculas, selfLink));
     }
 
-    // ===================== GET BY TITULO =====================
+    // GET BY TITULO - Busca películas por título con links HATEOAS
     @GetMapping("/buscar")
     public ResponseEntity<CollectionModel<EntityModel<Pelicula>>> buscarPorTitulo(@RequestParam String titulo) {
         List<EntityModel<Pelicula>> peliculas = peliculaService.buscarPorTitulo(titulo)
