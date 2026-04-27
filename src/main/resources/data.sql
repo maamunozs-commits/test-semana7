@@ -1,0 +1,8 @@
+INSERT INTO peliculas (titulo, director, genero, anio_estreno, duracion_minutos, sinopsis) VALUES ('El Senor de los Anillos', 'Peter Jackson', 'Fantasia', 2001, 178, 'Un hobbit emprende un viaje para destruir el Anillo Unico.');
+INSERT INTO peliculas (titulo, director, genero, anio_estreno, duracion_minutos, sinopsis) VALUES ('Inception', 'Christopher Nolan', 'Ciencia Ficcion', 2010, 148, 'Un ladron roba secretos a traves de los suenos.');
+INSERT INTO peliculas (titulo, director, genero, anio_estreno, duracion_minutos, sinopsis) VALUES ('El Padrino', 'Francis Ford Coppola', 'Drama', 1972, 175, 'La historia de la familia mafiosa Corleone.');
+INSERT INTO peliculas (titulo, director, genero, anio_estreno, duracion_minutos, sinopsis) VALUES ('Interestelar', 'Christopher Nolan', 'Ciencia Ficcion', 2014, 169, 'Astronautas buscan un nuevo hogar para la humanidad.');
+INSERT INTO peliculas (titulo, director, genero, anio_estreno, duracion_minutos, sinopsis) VALUES ('Pulp Fiction', 'Quentin Tarantino', 'Thriller', 1994, 154, 'Historias de crimen entrelazadas en Los Angeles.');
+INSERT INTO peliculas (titulo, director, genero, anio_estreno, duracion_minutos, sinopsis) VALUES ('El Club de la Pelea', 'David Fincher', 'Drama', 1999, 139, 'Un hombre insomne crea un club de lucha clandestino.');
+INSERT INTO peliculas (titulo, director, genero, anio_estreno, duracion_minutos, sinopsis) VALUES ('Matrix', 'Las Hermanas Wachowski', 'Ciencia Ficcion', 1999, 136, 'Un hacker descubre que el mundo es una simulacion.');
+INSERT INTO peliculas (titulo, director, genero, anio_estreno, duracion_minutos, sinopsis) VALUES ('Forrest Gump', 'Robert Zemeckis', 'Drama', 1994, 142, 'La historia de un hombre simple en la historia americana.');
